@@ -1,10 +1,10 @@
 # StockFlow | Version 1
 
-**Retail Operations & Business Intelligence Platform**
+**Business Operations & Business Intelligence Platform**
 
 *Organize. Control. Grow.*
 
-StockFlow is a modular retail management application created by Leslie Rodriguez, Independent Business Systems Analyst. It connects existing retail systems with inventory control, financial reconciliation and business analytics, turning operational records into useful management information.
+StockFlow is a modular business management platform designed to help businesses manage inventory, streamline operations, monitor financial performance and make data-driven decisions. Created by Leslie Rodriguez, Independent Business Systems Analyst, it originated in practical retail operations and is designed to adapt to inventory-based businesses across different industries.
 
 Version 1 is based on the Google Apps Script application developed in a real retail environment, supported by Python integration services and SQL data processing.
 
