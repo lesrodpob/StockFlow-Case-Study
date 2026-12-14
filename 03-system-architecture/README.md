@@ -11,7 +11,7 @@ flowchart TD
  CONFIG[Business configuration] --> CONTRACT
  CONTRACT --> MYSQL[MrCloud / MySQL]
  CONTRACT --> ACCESS[Microsoft Access]
- CONTRACT --> DEMO[Planned synthetic data source]
+ CONTRACT --> DEMO[Demo Data Source]
 ```
 
 The diagram represents the target logical architecture, not a verified deployment topology.
