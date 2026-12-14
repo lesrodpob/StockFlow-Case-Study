@@ -1,6 +1,6 @@
 # Business value | Version 1
 
-StockFlow brings operational and analytical information together in a single retail management application. Its value lies in reducing fragmented manual workflows and improving visibility into inventory and financial activity.
+StockFlow brings operational and analytical information together in a single business management platform. Its value lies in reducing fragmented manual workflows and improving visibility into inventory and financial activity.
 
 | Value area | Product contribution |
 |---|---|
