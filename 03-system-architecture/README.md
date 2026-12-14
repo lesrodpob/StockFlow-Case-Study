@@ -2,24 +2,37 @@
 
 StockFlow is built on a modular architecture that combines a Google Apps Script web application, Google Sheets for operational data management, and Python-based integration services.
 
-Its configurable integration layer connects external data sources with shared business modules, enabling data synchronization, operational management and business analytics across different business environments.
+Its integration layer is designed to connect external data sources with shared business modules through configurable interfaces, supporting operational management and business analytics across different business environments.
 
-## Modular integration architecture
+## Modular architecture
 
 ```mermaid
 flowchart TD
- UI[StockFlow web application] --> CORE[Business modules]
- CORE --> RECORDS[Operational records]
- CORE --> INTEGRATION[Integration layer]
- INTEGRATION --> MYSQL[MrCloud / MySQL]
- INTEGRATION --> ACCESS[Microsoft Access]
- INTEGRATION --> DEMO[Demo Data Source]
+ UI["Presentation Layer<br/>Google Apps Script · HTML · CSS · JavaScript"]
+ CORE["Business Logic Layer<br/>Business modules and rules"]
+ STORE["Data Persistence Layer<br/>Google Sheets"]
+ INT["Integration Layer<br/>Python integration services"]
+ CONFIG["Integration Configuration"]
+ MYSQL["MrCloud / MySQL"]
+ ACCESS["Microsoft Access"]
+ DEMO["Demo Data Source"]
+ UI --> CORE
+ CORE <--> STORE
+ CORE <--> INT
+ CONFIG --> INT
+ INT --> MYSQL
+ INT --> ACCESS
+ INT --> DEMO
 ```
 
-The diagram illustrates StockFlow's modular architecture, highlighting the separation between business logic, operational data management and external system integrations.
+The diagram illustrates the separation between business logic, operational data management and external system integrations. The integration configuration defines the intended data source for each installation, keeping source-specific behavior separate from shared business workflows.
 
-The integration layer is designed to support multiple data sources through a configurable architecture, allowing StockFlow to adapt to different business environments without modifying its core functionality.
+## Architectural principles
 
-Data synchronization preserves the integrity of external systems, while StockFlow provides independent operational workflows, historical records and analytical capabilities.
+- **Modularity:** distinct responsibilities across presentation, business logic, persistence and integration.
+- **Maintainability:** shared business workflows and isolated integration-specific components.
+- **Interoperability:** configurable connectivity designed to accommodate different external systems.
+- **Data integrity:** synchronization and independent operational records preserve the integrity of source systems.
+- **Extensibility:** a foundation for additional integrations and product enhancements.
 
-This architectural approach promotes scalability, maintainability, interoperability and flexibility, providing a solid foundation for future integrations and product enhancements.
+The configurable architecture builds on the existing integration services, with Microsoft Access and the demo data source extending the Version 1 integration scope.
