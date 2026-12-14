@@ -1,15 +1,17 @@
-# Quality assurance strategy
+# Quality assurance
 
-## Proposed test matrix
-| ID | Scenario | Expected result | Status |
-|---|---|---|---|
-| TC-01 | Physical count equals system stock | Zero discrepancy | Not run |
-| TC-02 | Physical count differs from system stock | Correct signed discrepancy | Not run |
-| TC-03 | System stock is negative | Display source value without silently coercing it | Not run |
-| TC-04 | Adapter connection fails | Clear error; no false success | Not run |
-| TC-05 | Unauthorized adjustment | Request rejected | Not run |
-| TC-06 | Adjustment repeated after failure | No unintended duplicate adjustment | Not run |
-| TC-07 | Disabled module requested directly | Server denies access | Not run |
-| TC-08 | Replenishment with missing inputs | Explicit validation or documented fallback | Not run |
+Reliability is particularly important in StockFlow because inventory discrepancies and financial records influence real business decisions. The quality strategy focuses on calculation accuracy, integration consistency, authorization and safe handling of failures.
 
-Run applicable cases against both integration types in isolated test environments. Record build identifier, fixture, actual result, evidence and defect reference. Add automated unit and adapter contract tests using pytest where practical. This document is a plan, not evidence of executed tests.
+| Validation area | Expected outcome |
+|---|---|
+| Matching physical and system quantities | Zero discrepancy |
+| Different quantities | Correct signed discrepancy |
+| Negative system stock | Source value preserved |
+| Integration failure | Explicit failure rather than false success |
+| Unauthorized adjustment | Access denied |
+| Repeated adjustment | No unintended duplicate correction |
+| Missing replenishment inputs | Clear validation or documented fallback |
+
+The standardization initiative introduces a cross-integration validation approach for Access and MrCloud. Functional scenarios, regression coverage and integration contract tests form the proposed quality model.
+
+**Evidence status:** formal execution results and automated coverage have not yet been published. This page describes the quality strategy rather than completed test results.
