@@ -1,9 +1,7 @@
-# Product demonstration
+# Product demonstration | Version 1
 
-The planned StockFlow demo will present a fictional retail business in English, illustrating how operational data becomes actionable information.
+StockFlow's public demo is designed around a fictional retail business. It showcases how inventory information, physical counts, discrepancies and commercial records support operational decisions.
 
-The experience will center on inventory verification, discrepancy analysis, loss management and replenishment insights. Visitors will be able to explore representative workflows without accessing real business records.
+The demonstration experience centers on stock verification, loss management, adjustment tracking and replenishment insights. Synthetic product and transaction records provide a realistic retail context without exposing confidential business information.
 
-The demo is designed as an isolated product experience using synthetic data, with no production database connections or customer credentials.
-
-**Availability:** the public interactive demo is planned and does not yet have a live URL. Its final scope will reflect the validated current edition.
+**Availability:** the interactive demo is an upcoming addition to Version 1.
