@@ -1,16 +1,18 @@
-# Requirements and acceptance criteria
+# Functional design
 
-The following are representative requirements to validate against the application; they are not signed-off acceptance records.
+StockFlow translates retail business needs into structured workflows. The following design specifications describe intended behavior across the current product scope and standardization initiative; they are not a claim of completed acceptance testing.
 
-| ID | Requirement | Acceptance criteria |
-|---|---|---|
-| FR-01 | Stock verification | Show system quantity, accept physical counts and calculate the difference. |
-| FR-02 | Loss management | Record a reason and quantity for a loss and retain its history. |
-| FR-03 | Inventory adjustment | Require authorized confirmation, record the result and report integration failures. |
-| FR-04 | Replenishment | Present suggested quantities with explainable inputs and allow review before ordering. |
-| FR-05 | Configurable integration | Select the external data adapter through configuration without duplicating shared business modules. |
-| NFR-01 | Data isolation | Keep client credentials, data and environments separate. |
-| NFR-02 | Recoverability | Back up persistent data and document rollback procedures before deployment. |
+| Domain | Expected behavior |
+|---|---|
+| Inventory verification | Physical quantities are compared with system quantities to identify signed discrepancies. |
+| Loss management | Loss records associate quantities and reasons with historical information. |
+| Inventory adjustment | Corrections are subject to authorization and integration capabilities. |
+| Replenishment | Suggested purchases are based on inventory information and remain subject to managerial review. |
+| Integration | External system selection is separated from shared business workflows. |
+| Data protection | Client information and credentials remain isolated across installations. |
 
-## Example user story
-As a store manager, I want to compare physical stock with system stock so that I can investigate discrepancies before approving adjustments.
+## Example business workflow
+
+A manager compares a physical count with the inventory recorded by the retail system. A discrepancy becomes an investigation rather than an automatic correction. Loss recording and authorized adjustment provide a path toward reconciliation and traceability.
+
+The standard edition extends these principles across different external data sources. Exact behavior and availability depend on the integration and validated release.
