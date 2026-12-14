@@ -1,12 +1,13 @@
-# Business value and impact
+# Business value | Version 1
 
-StockFlow addresses practical retail challenges through structured operational workflows and clearer management information. Earlier solutions originated in real business contexts; the current standardization initiative extends that experience toward a reusable product.
+StockFlow brings operational and analytical information together in a single retail management application. Its value lies in reducing fragmented manual workflows and improving visibility into inventory and financial activity.
 
-| Value area | Potential measurement |
+| Value area | Product contribution |
 |---|---|
-| Operational efficiency | Time required for comparable inventory counts |
-| Inventory reliability | Time between discrepancy detection and resolution |
-| Product availability | Stockout frequency across comparable periods |
-| Reporting efficiency | Manual effort required to prepare equivalent reports |
+| Inventory control | Structured counts and discrepancy visibility |
+| Loss management | Financial visibility into inventory differences |
+| Financial control | Daily and monthly reconciliation |
+| Purchasing | Stock and supplier information for decisions |
+| Management reporting | Consolidated product and sales analysis |
 
-These indicators connect technical functionality to business outcomes. Quantified baselines and measured improvements have not yet been published, so the case study does not claim specific savings or revenue increases.
+These capabilities address real operational needs. Quantitative business outcomes will be presented as measured results become available.
