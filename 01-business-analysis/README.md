@@ -1,6 +1,6 @@
 # Business case | Version 1
 
-StockFlow addresses the gap between retail transaction processing and day-to-day management. Existing point-of-sale systems record commercial activity; StockFlow brings that information into workflows for inventory reconciliation, purchasing analysis and financial control.
+StockFlow addresses the gap between transaction processing and day-to-day business management. Its origins in retail operations provide a practical foundation for serving inventory-based businesses across different industries. Existing point-of-sale systems record commercial activity; StockFlow brings that information into workflows for inventory reconciliation, purchasing analysis and financial control.
 
 | Business need | StockFlow capability |
 |---|---|
