@@ -1,13 +1,7 @@
-# Product delivery and project management
+# Product delivery | Version 1
 
-StockFlow's development connects operational needs with technical design and incremental delivery. The product has evolved from focused retail tools toward a configurable management solution.
+StockFlow originated in practical business analysis and evolved through incremental development of operational and analytical modules.
 
-The current standardization initiative centers on shared workflows, external system integration, inventory reconciliation and release reliability.
+The product's delivery model connects retail needs, functional design, integration development and validation. Jira provides the project management workspace, while GitHub separates proprietary source control from the public product case study.
 
-## Delivery model
-
-Jira is the selected platform for managing requirements, user stories and defects. GitHub provides source control and a public case-study repository separate from proprietary application code.
-
-The intended traceability model connects business requirements with implementation changes, acceptance criteria and validation evidence. The formal workflow and Jira-to-GitHub integration are still being established; no completed issue-to-release traceability is claimed here.
-
-The public case study presents product decisions and verified evidence rather than internal task instructions.
+The current engineering focus is the standardization of the existing application, preserving its operational workflows while extending integration flexibility. Requirements, defects and release evidence form the basis of the evolving delivery process.
