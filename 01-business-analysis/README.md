@@ -1,16 +1,13 @@
-# Business case
+# Business case | Version 1
 
-StockFlow originated in practical retail operations, where physical inventory, point-of-sale records and management reporting do not always provide a consistent view of the business. Existing systems remain valuable for transaction processing, but managers also need tools that support investigation and decision-making.
+StockFlow addresses the gap between retail transaction processing and day-to-day management. Existing point-of-sale systems record commercial activity; StockFlow brings that information into workflows for inventory reconciliation, purchasing analysis and financial control.
 
-| Business challenge | Product value |
+| Business need | StockFlow capability |
 |---|---|
-| Manual inventory reconciliation | Structured comparison of physical and system stock |
-| Unexplained inventory differences | Visibility into losses and stock adjustments |
-| Reactive purchasing | Inventory-based replenishment insights |
-| Fragmented financial information | Consolidated cash and financial analysis |
+| Physical stock differs from system records | Stock verification and discrepancy tracking |
+| Inventory losses require investigation | Loss valuation and adjustment history |
+| Purchasing decisions require stock visibility | Replenishment information and purchase analytics |
+| Daily cash activity needs reconciliation | Cash closing and payment information |
+| Management needs a consolidated view | Sales, product and monthly financial analysis |
 
-The product serves managers, inventory staff and cashiers, whose responsibilities range from recording operational information to reviewing business performance.
-
-Early operational solutions focused on digitizing repetitive tasks. The current Apps Script initiative expands this concept into a modular management application, while the standardization initiative addresses differences between external retail systems.
-
-StockFlow's value proposition is continuity: retailers can retain their existing systems while gaining a more focused operational and analytical layer.
+The application serves managers and operational staff while retaining the retailer's existing transaction system. Its modular design reflects the practical needs of a working retail environment.
