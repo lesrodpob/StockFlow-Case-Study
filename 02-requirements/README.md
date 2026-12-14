@@ -1,18 +1,19 @@
-# Functional design
+# Functional design | Version 1
 
-StockFlow translates retail business needs into structured workflows. The following design specifications describe intended behavior across the current product scope and standardization initiative; they are not a claim of completed acceptance testing.
+StockFlow organizes retail information around business workflows rather than isolated database records.
 
-| Domain | Expected behavior |
-|---|---|
-| Inventory verification | Physical quantities are compared with system quantities to identify signed discrepancies. |
-| Loss management | Loss records associate quantities and reasons with historical information. |
-| Inventory adjustment | Corrections are subject to authorization and integration capabilities. |
-| Replenishment | Suggested purchases are based on inventory information and remain subject to managerial review. |
-| Integration | External system selection is separated from shared business workflows. |
-| Data protection | Client information and credentials remain isolated across installations. |
+## Inventory reconciliation
 
-## Example business workflow
+Physical quantities are compared with system stock. Custom counting lists and historical records support recurring verification. Discrepancies can be reviewed through loss management and inventory adjustment tracking. The adjustment workflow records corrections performed in the external retail system; it does not directly overwrite ERP stock.
 
-A manager compares a physical count with the inventory recorded by the retail system. A discrepancy becomes an investigation rather than an automatic correction. Loss recording and authorized adjustment provide a path toward reconciliation and traceability.
+## Financial control
 
-The standard edition extends these principles across different external data sources. Exact behavior and availability depend on the integration and validated release.
+Daily cash reconciliation brings together sales, expenses, credits and other payment activity. Monthly closing consolidates commercial and financial information for management review.
+
+## Commercial analysis
+
+Product, sales and purchasing information supports investigation of inventory movements, commercial performance and replenishment needs.
+
+## Data continuity
+
+Synchronization publishes retail data for consumption by the application modules. The integration separates operational reporting from the external transaction system.
