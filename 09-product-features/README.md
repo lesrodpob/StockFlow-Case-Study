@@ -28,8 +28,3 @@ StockFlow's Google Apps Script edition brings together operational management an
 
 Data synchronization, historical records, custom inventory lists and printable reports connect the product workflows.
 
-## Product evolution
-
-What-If Analysis is an upcoming enhancement within Sales Analytics, designed to explore the impact of pricing, discounts, costs and sales targets on revenue and margins.
-
-The Version 1 standardization initiative extends the existing MrCloud integration toward Microsoft Access and a dedicated demo data source.
