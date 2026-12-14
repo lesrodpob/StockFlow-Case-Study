@@ -1,23 +1,23 @@
 # System architecture
 
-StockFlow is a Python/Flask retail application with SQL-based integrations. The following diagram describes the target standard architecture; implementation and compatibility are subject to code review and testing.
+StockFlow's current product initiative uses Google Apps Script. Earlier Python/Flask prototypes and integration components form part of its development history. The standardization initiative introduces a shared architecture for retailers using different external systems.
+
+## Target integration architecture
 
 ```mermaid
 flowchart TD
- UI[Web interface] --> CORE[Shared business modules]
+ UI[StockFlow interface] --> CORE[Shared business workflows]
  CORE --> CONTRACT[Integration interface]
- CONFIG[Client configuration] --> CONTRACT
- CONTRACT --> MYSQL[MrCloud / MySQL adapter]
- CONTRACT --> ACCESS[Microsoft Access adapter]
- CONTRACT --> DEMO[Synthetic data adapter - planned]
+ CONFIG[Business configuration] --> CONTRACT
+ CONTRACT --> MYSQL[MrCloud / MySQL]
+ CONTRACT --> ACCESS[Microsoft Access]
+ CONTRACT --> DEMO[Planned synthetic data source]
 ```
 
-## Design decisions
-- Maintain one shared application rather than a code fork per customer.
-- Encapsulate external database access behind adapters with explicit capabilities.
-- Keep module availability and environment settings separate from integration selection.
-- Enforce module permissions on the server, not only in navigation.
-- Isolate demo data and disable access to production systems.
+The diagram represents the target logical architecture, not a verified deployment topology.
 
-## Trade-offs
-A shared core reduces duplication but requires adapter contracts and regression tests. Access and MySQL may differ in supported operations, transaction behavior and data semantics; unsupported operations must fail safely.
+A common business layer reduces duplication across installations. Integration-specific components account for differences in data models and supported operations. Business configuration determines which capabilities are available, while access control and environment isolation protect operational data.
+
+The principal trade-off is that a shared architecture requires consistent integration contracts and cross-system validation. Access and MySQL may differ in transaction behavior and supported adjustments.
+
+A future React platform is a separate evolution of the product and is not presented as the current implementation.
