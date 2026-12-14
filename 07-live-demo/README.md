@@ -1,20 +1,9 @@
-# Live demo roadmap
+# Product demonstration
 
-**Status: planned. No live demo URL is available yet.**
+The planned StockFlow demo will present a fictional retail business in English, illustrating how operational data becomes actionable information.
 
-The English-language demonstration will represent a fictional retail store using synthetic inventory, product and sales records.
+The experience will center on inventory verification, discrepancy analysis, loss management and replenishment insights. Visitors will be able to explore representative workflows without accessing real business records.
 
-## Visitor journey
+The demo is designed as an isolated product experience using synthetic data, with no production database connections or customer credentials.
 
-1. Explore inventory and select products for a physical count.
-2. Enter counts and review discrepancies.
-3. Simulate loss recording and an inventory adjustment.
-4. Review replenishment suggestions and their inputs.
-
-## Isolation and security
-
-No production database connections, real credentials or client records. Use isolated visitor sessions or resettable data, restrict privileged operations and verify server-side access controls before publication.
-
-## Completion criteria
-
-A publicly accessible demo, a documented visitor journey, synthetic fixtures and recorded functional test results.
+**Availability:** the public interactive demo is planned and does not yet have a live URL. Its final scope will reflect the validated current edition.
