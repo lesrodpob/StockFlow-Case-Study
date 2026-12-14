@@ -39,6 +39,13 @@ flowchart TB
     style SOURCES fill:transparent,stroke:#A0B8B4,stroke-dasharray:4 3
 ```
 
+**Diagram legend**
+
+| Connection | Meaning |
+|---|---|
+| Solid line (───) | Component communication or data flow |
+| Dashed arrow (┄┄►) | Configuration dependency |
+
 ## Architecture layers
 
 | Layer | Responsibility |
