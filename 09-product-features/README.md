@@ -1,31 +1,35 @@
-# Product features — current edition
+# Product features | Version 1
 
-StockFlow's current Google Apps Script initiative brings together retail operations and business analysis. Its working functional scope comprises the following capabilities.
+StockFlow's Google Apps Script edition brings together operational management and business analytics.
 
-## Operational management
+## Daily operations
 
-| Module | Product value |
+| Module or capability | Description |
 |---|---|
-| Stock Verification | Physical counts and visibility into inventory discrepancies |
-| Loss & Waste Management | Traceability and valuation of inventory losses |
-| Inventory Adjustments | Controlled reconciliation of stock differences |
-| Cash Reconciliation | Visibility into daily cash, expenses, credits and payment information |
+| Stock Verification | Physical counts, system stock comparison, custom lists and history |
+| Loss & Waste Management | Inventory discrepancy records and cost valuation |
+| Inventory Adjustments | Review of discrepancies and confirmation of corrections made in the retail system |
+| Cash Reconciliation | Daily sales, expenses, credits, payments and cash closing |
+| Inventory Movements | Operational stock movement information |
 
 ## Management and analytics
 
-| Module | Product value |
+| Module or capability | Description |
 |---|---|
-| Monthly Financial Closing | Consolidated revenue, purchases and expenses |
-| Product Analytics | Visibility into inventory behavior and product movements |
-| Purchasing Analytics | Purchase history and supplier transaction insights |
-| Sales Analytics | Sales trends and product performance |
-| Smart Replenishment | Inventory-based purchasing recommendations |
-| Product Catalog | Product identifiers, categories and stock information |
+| Monthly Financial Closing | Monthly sales, purchases, expenses and financial summary |
+| Product Analytics | Product movement history, inventory behavior and transaction details |
+| Purchasing Analytics | Purchase history and document details |
+| Sales Analytics | Commercial performance and sales information |
+| Smart Replenishment | Stock availability and replenishment information |
+| Product Catalog | Product codes, barcodes, categories, prices and stock |
+| Supplier Information | Supplier records and purchasing context |
 
-Data synchronization, external integrations, custom counting lists, historical records and printable reports are supporting capabilities rather than separate product modules.
+## Supporting capabilities
+
+Data synchronization, historical records, custom inventory lists and printable reports connect the product workflows.
 
 ## Product evolution
 
-**What-If Analysis** is a planned enhancement within Sales Analytics. It will explore how changes in pricing, discounts, purchasing costs and sales targets could affect revenue and margins.
+What-If Analysis is an upcoming enhancement within Sales Analytics, designed to explore the impact of pricing, discounts, costs and sales targets on revenue and margins.
 
-The future React platform is outside this edition's scope. The module inventory reflects the working scope discussed during development; individual availability in Apps Script and across integrations has not yet been independently verified against the source code.
+The Version 1 standardization initiative extends the existing MrCloud integration toward Microsoft Access and a dedicated demo data source.
