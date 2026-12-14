@@ -1,6 +1,8 @@
 # System architecture | Version 1
 
-StockFlow combines a Google Apps Script web application, Google Sheets operational records and Python integration services. Its MrCloud integration reads MySQL retail data and publishes synchronized information for the application's business workflows.
+StockFlow is built on a modular architecture that combines a Google Apps Script web application, Google Sheets for operational data management, and Python-based integration services.
+
+Its configurable integration layer connects external data sources with shared business modules, enabling data synchronization, operational management and business analytics across different business environments.
 
 ## Modular integration architecture
 
@@ -14,8 +16,10 @@ flowchart TD
  INTEGRATION --> DEMO[Demo Data Source]
 ```
 
-The diagram illustrates StockFlow's modular architecture, highlighting the separation between business logic and external data integrations.
+The diagram illustrates StockFlow's modular architecture, highlighting the separation between business logic, operational data management and external system integrations.
 
-The existing MrCloud synchronization uses read-only database access. Inventory adjustments are recorded as operational confirmations rather than direct changes to ERP stock.
+The integration layer is designed to support multiple data sources through a configurable architecture, allowing StockFlow to adapt to different business environments without modifying its core functionality.
 
-Version 1 standardization extends this architecture with configurable integration selection. Microsoft Access connectivity and the demo data source are part of that extension.
+Data synchronization preserves the integrity of external systems, while StockFlow provides independent operational workflows, historical records and analytical capabilities.
+
+This architectural approach promotes scalability, maintainability, interoperability and flexibility, providing a solid foundation for future integrations and product enhancements.
