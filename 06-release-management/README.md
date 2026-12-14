@@ -1,26 +1,16 @@
-# Release and change management
+# Product evolution and release management
 
-## Environment strategy
+StockFlow is progressing from operational tools toward a standardized, configurable application. The current Apps Script initiative and the future React platform represent different stages of product evolution, rather than interchangeable implementations.
 
-| Environment | Purpose |
+## Environment model
+
+| Environment | Role |
 |---|---|
 | DEV | Development and experimentation |
-| QA | Integration and regression testing |
-| PROD | Stable client deployments |
-| DEMO | Public demonstration with synthetic data |
+| QA | Isolated functional and integration validation |
+| PROD | Stable business operation |
+| DEMO | Public experience with synthetic data |
 
-## Proposed Git workflow
+The proposed release model separates source-control branches from runtime environments. Git history provides change traceability, while environment-specific configuration isolates credentials and data. Version identification, compatibility checks and recovery planning support controlled deployment.
 
-Feature branch → develop → testing → main → version tag → deployment.
-
-Branches track source code; environments are separate runtime installations. Promote the same validated release artifact where practical. Keep credentials and environment-specific settings outside source control.
-
-## Deployment checklist
-
-- Review acceptance criteria and test evidence.
-- Back up application data and verify recovery procedures.
-- Check migration compatibility and record the current version.
-- Deploy the approved build and perform smoke tests.
-- Record the installed version and any incidents.
-
-Rollback requires a compatible application version and a verified data recovery plan. This is the proposed release process; execution evidence will be added as releases are validated.
+The environment model is being formalized. Official release numbers, deployment records and validated release evidence are not yet published.
