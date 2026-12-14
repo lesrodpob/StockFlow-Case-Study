@@ -16,7 +16,7 @@ flowchart TB
       SQL[("Relational<br/>databases")]
       FILE[("File-based<br/>databases")]
       DEMO[("Synthetic<br/>data sources")]
-      API("External APIs<br/>Extension point")
+      API("External APIs")
     end
     UI --> CORE
     CORE <--> STORE
@@ -25,19 +25,17 @@ flowchart TB
     INT --- SQL
     INT --- FILE
     INT --- DEMO
-    INT -.- API
+    INT --- API
     classDef primary fill:#163B46,stroke:#163B46,color:#FFFFFF,stroke-width:2px
     classDef logic fill:#D5F0E9,stroke:#368C80,color:#123E3B,stroke-width:2px
     classDef storage fill:#EAF1F8,stroke:#6487A5,color:#19394F
     classDef config fill:#FFF4D9,stroke:#B99A55,color:#614B20
     classDef source fill:#F0F8F5,stroke:#77A99B,color:#244A42
-    classDef future fill:#F3F4F6,stroke:#88929D,color:#475569,stroke-dasharray:5 4
     class UI primary
     class CORE,INT logic
     class STORE storage
     class CONFIG config
-    class SQL,FILE,DEMO source
-    class API future
+    class SQL,FILE,DEMO,API source
     style SOURCES fill:transparent,stroke:#A0B8B4,stroke-dasharray:4 3
 ```
 
@@ -51,9 +49,7 @@ flowchart TB
 | Integration | Data extraction, transformation and synchronization |
 | Integration configuration | Selection of the appropriate data source and adapter |
 
-The architecture is designed to accommodate relational databases such as MySQL, file-based databases such as Microsoft Access, and synthetic data for product demonstrations. External APIs represent an extension point for future connectivity.
-
-The diagram describes the Version 1 architectural design, with configurable integrations as its guiding principle.
+StockFlow’s integration architecture accommodates different categories of data sources: relational databases, file-based databases, synthetic datasets and API-based services. The diagram presents the architectural design rather than a catalog of implemented connectors. Configurable adapters keep external data technologies separate from the application’s shared business logic.
 
 ## Architectural principles
 
