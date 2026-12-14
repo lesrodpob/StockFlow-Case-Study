@@ -1,35 +1,31 @@
-# Product features
+# Product features — current edition
 
-StockFlow brings retail operations and business analysis together in a modular application. This overview focuses on the current Google Apps Script product initiative, rather than the future React platform.
+StockFlow's current Google Apps Script initiative brings together retail operations and business analysis. Its working functional scope comprises the following capabilities.
 
 ## Operational management
 
-| Capability | Business purpose |
+| Module | Product value |
 |---|---|
-| Stock Verification | Compare physical inventory with system quantities and identify discrepancies. |
-| Loss & Waste Management | Track inventory losses and their financial value. |
-| Inventory Adjustments | Support controlled correction of inventory discrepancies. |
-| Cash Reconciliation | Reconcile daily cash activity, expenses, credits and payment information. |
+| Stock Verification | Physical counts and visibility into inventory discrepancies |
+| Loss & Waste Management | Traceability and valuation of inventory losses |
+| Inventory Adjustments | Controlled reconciliation of stock differences |
+| Cash Reconciliation | Visibility into daily cash, expenses, credits and payment information |
 
 ## Management and analytics
 
-| Capability | Business purpose |
+| Module | Product value |
 |---|---|
-| Monthly Financial Closing | Consolidate monthly revenue, purchases and expenses. |
-| Product Analytics | Understand stock behavior and product movements. |
-| Purchasing Analytics | Explore purchase history and supplier transactions. |
-| Sales Analytics | Understand sales trends and product performance. |
-| Smart Replenishment | Support purchasing decisions based on stock availability. |
-| Product Catalog | Organize product identifiers, categories and inventory information. |
+| Monthly Financial Closing | Consolidated revenue, purchases and expenses |
+| Product Analytics | Visibility into inventory behavior and product movements |
+| Purchasing Analytics | Purchase history and supplier transaction insights |
+| Sales Analytics | Sales trends and product performance |
+| Smart Replenishment | Inventory-based purchasing recommendations |
+| Product Catalog | Product identifiers, categories and stock information |
 
-## Supporting capabilities
+Data synchronization, external integrations, custom counting lists, historical records and printable reports are supporting capabilities rather than separate product modules.
 
-Data synchronization, external system integration, custom counting lists, historical records and printable reports support the operational workflows.
+## Product evolution
 
-## Sales Analytics — planned enhancement
+**What-If Analysis** is a planned enhancement within Sales Analytics. It will explore how changes in pricing, discounts, purchasing costs and sales targets could affect revenue and margins.
 
-What-If Analysis is envisioned as an extension of Sales Analytics, allowing managers to explore the potential effects of price changes, discounts, purchasing costs and sales targets on revenue and margins. It is not a standalone module or an implemented feature at this stage.
-
-## Scope and availability
-
-The capabilities above describe the working product scope discussed during development. Individual module availability and implementation status in Google Apps Script, as distinct from earlier prototypes, remain subject to source-code verification. Integration-specific capabilities may vary. The future React platform is outside this case study's current scope.
+The future React platform is outside this edition's scope. The module inventory reflects the working scope discussed during development; individual availability in Apps Script and across integrations has not yet been independently verified against the source code.
