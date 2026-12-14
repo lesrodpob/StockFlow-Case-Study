@@ -1,16 +1,14 @@
-# Product evolution and release management
+# Release management | Version 1
 
-StockFlow is progressing from operational tools toward a standardized, configurable application. The current Apps Script initiative and the future React platform represent different stages of product evolution, rather than interchangeable implementations.
+Version 1 establishes the existing Google Apps Script application as the foundation of StockFlow's standardized product.
 
-## Environment model
-
-| Environment | Role |
+| Environment | Purpose |
 |---|---|
-| DEV | Development and experimentation |
-| QA | Isolated functional and integration validation |
-| PROD | Stable business operation |
-| DEMO | Public experience with synthetic data |
+| DEV | Product development |
+| QA | Functional and integration validation |
+| PROD | Retail operations |
+| DEMO | Public product experience |
 
-The proposed release model separates source-control branches from runtime environments. Git history provides change traceability, while environment-specific configuration isolates credentials and data. Version identification, compatibility checks and recovery planning support controlled deployment.
+The environment strategy separates development and validation from live business information. Git-based version control supports traceability and controlled changes as the product evolves.
 
-The environment model is being formalized. Official release numbers, deployment records and validated release evidence are not yet published.
+Version 1 standardization focuses on preserving existing functionality while introducing configurable integrations and a formal release process.
